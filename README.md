@@ -1,7 +1,10 @@
-# 🏥 Hospital Patient Queue Management System
+<h1 align="center">🏥 Hospital Patient Queue Management System</h1>
 
-<p align="center">   <b>A Simple Queue-Based Patient Management System Using C</b>   <br>   Implemented using Data Structures and Algorithms </p>
-
+<p align="center">
+  <b>A Simple Queue-Based Patient Management System Using C</b>
+  <br>
+  Implemented using Data Structures and Algorithms
+</p>
 ---
 
 ## 📌 About the Project
@@ -128,7 +131,7 @@ Through this project, I explored:
 <p align="center">
   <b>Developed as a Data Structures and Algorithms (DSA) Project.</b>
   <br>
-  Made with C ❤️
+  Made with C 
 </p>
-&#x20; Made with C ❤️
-\</p>
+&#x20; Made with C 
+</p>
