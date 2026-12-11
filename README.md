@@ -133,5 +133,4 @@ Through this project, I explored:
   <br>
   Made with C 
 </p>
-&#x20; Made with C 
-</p>
+
