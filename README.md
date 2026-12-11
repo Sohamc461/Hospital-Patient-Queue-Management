@@ -1,10 +1,6 @@
 # 🏥 Hospital Patient Queue Management System
 
-\<p align="center">
-&#x20; \<b>A Simple Queue-Based Patient Management System Using C\</b>
-&#x20; \<br>
-&#x20; Implemented using Data Structures and Algorithms
-\</p>
+\<p align="center">   \<b>A Simple Queue-Based Patient Management System Using C\</b>   \<br>   Implemented using Data Structures and Algorithms \</p>
 
 ---
 
