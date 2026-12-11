@@ -1,6 +1,6 @@
 # 🏥 Hospital Patient Queue Management System
 
-\<p align="center">   \<b>A Simple Queue-Based Patient Management System Using C\</b>   \<br>   Implemented using Data Structures and Algorithms \</p>
+<p align="center">   <b>A Simple Queue-Based Patient Management System Using C</b>   <br>   Implemented using Data Structures and Algorithms </p>
 
 ---
 
@@ -62,27 +62,21 @@ You need a C compiler such as GCC to compile and run the program.
 
 Open the terminal in the project directory and execute:
 
-```bash
 gcc main.c -o hospital_queue
-```
 
 ### Run the Program
 
 **Windows:**
 
-```bash
 hospital_queue.exe
-```
 
 **Linux / macOS:**
 
-```bash
 ./hospital_queue
-```
 
 ## 📋 Application Menu
 
-```text
+
 ====================================
      HOSPITAL PATIENT MANAGEMENT
 ====================================
@@ -94,7 +88,7 @@ hospital_queue.exe
 6. Exit
 ====================================
 Enter your choice:
-```
+
 
 ## ⏱️ Time Complexity
 
@@ -123,10 +117,9 @@ Through this project, I explored:
 - File handling for persistent patient records.
 - Improved patient information management.
 
----
 
-\<p align="center">
-&#x20; \<b>Developed as a Data Structures and Algorithms (DSA) Project.\</b>
-&#x20; \<br>
+<p align="center">
+&#x20; <b>Developed as a Data Structures and Algorithms (DSA) Project.</b>
+&#x20; <br>
 &#x20; Made with C ❤️
-\</p>
+</p>
