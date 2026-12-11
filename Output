@@ -1,0 +1,102 @@
+====================================
+     HOSPITAL PATIENT MANAGEMENT
+====================================
+1. Register New Patient
+2. Serve Next Patient
+3. Display Waiting Patients
+4. Search Patient
+5. Count Waiting Patients
+6. Exit
+====================================
+Enter your choice: 1
+
+Enter patient name: Soham Chatterjee
+Enter patient age: 20
+Enter health problem: Fever
+
+Patient registered successfully!
+Patient ID: 1
+
+====================================
+Enter your choice: 1
+
+Enter patient name: Shubham Singha
+Enter patient age: 21
+Enter health problem: Headache
+
+Patient registered successfully!
+Patient ID: 2
+
+====================================
+Enter your choice: 1
+
+Enter patient name: Sayan Mondal
+Enter patient age: 20
+Enter health problem: Cold
+
+Patient registered successfully!
+Patient ID: 3
+
+====================================
+Enter your choice: 3
+
+------ WAITING PATIENTS ------
+
+Patient ID: 1
+Name: Soham Chatterjee
+Age: 20
+Problem: Fever
+------------------------------
+Patient ID: 2
+Name: Shubham Singha
+Age: 21
+Problem: Headache
+------------------------------
+Patient ID: 3
+Name: Sayan Mondal
+Age: 20
+Problem: Cold
+------------------------------
+
+====================================
+Enter your choice: 5
+
+Total patients waiting: 3
+
+====================================
+Enter your choice: 2
+
+Serving Next Patient...
+
+Patient ID: 1
+Name: Soham Chatterjee
+Age: 20
+Problem: Fever
+
+Patient served successfully!
+
+====================================
+Enter your choice: 3
+
+------ WAITING PATIENTS ------
+
+Patient ID: 2
+Name: Shubham Singha
+Age: 21
+Problem: Headache
+------------------------------
+Patient ID: 3
+Name: Sayan Mondal
+Age: 20
+Problem: Cold
+------------------------------
+
+====================================
+Enter your choice: 5
+
+Total patients waiting: 2
+
+====================================
+Enter your choice: 6
+
+Thank you for using the system!
